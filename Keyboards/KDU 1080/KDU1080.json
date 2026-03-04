@@ -1,0 +1,149 @@
+{
+    "name": "KDU 1080",
+    "shapes": [
+        {
+            "x": 360,
+            "y": 60,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R0",
+            "col_pin": "IO2C0",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 120,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R0",
+            "col_pin": "IO2C1",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 180,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R0",
+            "col_pin": "IO2C2",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 240,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R0",
+            "col_pin": "IO2C3",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 300,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R0",
+            "col_pin": "IO2C4",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 360,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R0",
+            "col_pin": "IO2C5",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 480,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R1",
+            "col_pin": "IO2C0",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 540,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R1",
+            "col_pin": "IO2C1",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 600,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R1",
+            "col_pin": "IO2C2",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 660,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R1",
+            "col_pin": "IO2C3",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 720,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R1",
+            "col_pin": "IO2C4",
+            "shape_type": "button",
+            "border_thickness": 2
+        },
+        {
+            "x": 360,
+            "y": 780,
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "text": "-",
+            "row_pin": "IO1R1",
+            "col_pin": "IO2C5",
+            "shape_type": "button",
+            "border_thickness": 2
+        }
+    ]
+}

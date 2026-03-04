@@ -1,0 +1,192 @@
+{
+    "name": "K632311",
+    "shapes": [
+        {
+            "x": 480,
+            "y": 870,
+            "size": 120,
+            "text": "",
+            "image_path": "buttons\\SpecialKey2.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 630,
+            "y": 870,
+            "size": 60,
+            "text": "ALC",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "row_pin": null,
+            "col_pin": "\u2014 geen column \u2014"
+        },
+        {
+            "x": 720,
+            "y": 870,
+            "size": 120,
+            "text": "",
+            "image_path": "buttons\\SpecialKey1.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 840,
+            "y": 840,
+            "size": 120,
+            "text": "",
+            "image_path": "buttons\\3rotary.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 930,
+            "y": 600,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "row_pin": null,
+            "col_pin": "\u2014 geen column \u2014"
+        },
+        {
+            "x": 930,
+            "y": 480,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 930,
+            "y": 360,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 930,
+            "y": 240,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 930,
+            "y": 120,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 930,
+            "y": 720,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 330,
+            "y": 720,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 330,
+            "y": 600,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 330,
+            "y": 480,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 330,
+            "y": 360,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 330,
+            "y": 240,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 330,
+            "y": 120,
+            "size": 60,
+            "text": "-",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 360,
+            "y": 840,
+            "size": 120,
+            "text": "",
+            "image_path": "buttons\\dubbelrotary.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        }
+    ]
+}

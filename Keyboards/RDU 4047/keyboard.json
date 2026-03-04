@@ -1,0 +1,302 @@
+{
+    "name": "K2NG01",
+    "shapes": [
+        {
+            "x": 1140,
+            "y": 180,
+            "size": 60,
+            "text": "LOOK",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1260,
+            "y": 180,
+            "size": 60,
+            "text": "SG",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1380,
+            "y": 180,
+            "size": 60,
+            "text": "",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1500,
+            "y": 180,
+            "size": 60,
+            "text": "",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1620,
+            "y": 180,
+            "size": 60,
+            "text": "TEST",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 300,
+            "size": 60,
+            "text": "ALT",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 390,
+            "size": 60,
+            "text": "BARO",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 480,
+            "size": 60,
+            "text": "HT",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 570,
+            "size": 60,
+            "text": "VS",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 810,
+            "size": 60,
+            "text": "\ud83d\udd3c\nRNG",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 900,
+            "size": 60,
+            "text": "\ud83d\udd3d\nRNG",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 990,
+            "size": 60,
+            "text": "ARG",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1740,
+            "y": 1140,
+            "size": 60,
+            "text": "BP2",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 390,
+            "size": 60,
+            "text": "",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 480,
+            "size": 60,
+            "text": "SPD",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 570,
+            "size": 60,
+            "text": "G-RST",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 810,
+            "size": 60,
+            "text": "TCAS",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 660,
+            "size": 60,
+            "text": "T/M",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 900,
+            "size": 60,
+            "text": "NAV",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 990,
+            "size": 60,
+            "text": "HSI",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 1.0,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 1140,
+            "size": 60,
+            "text": "BP1",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1020,
+            "y": 240,
+            "size": 60,
+            "text": "\ud83d\udd3c\nBRT\n\ud83d\udd3d",
+            "image_path": "buttons\\vierkantknop.png",
+            "width_in_grids": 1.0,
+            "height_in_grids": 2.1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1260,
+            "y": 1260,
+            "size": 60,
+            "text": "CRS",
+            "image_path": "buttons\\tekstvak.png",
+            "width_in_grids": 1.2,
+            "height_in_grids": 0.7,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1500,
+            "y": 1260,
+            "size": 60,
+            "text": "HDG",
+            "image_path": "buttons\\tekstvak.png",
+            "width_in_grids": 1.2,
+            "height_in_grids": 0.7,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1710,
+            "y": 660,
+            "size": 120,
+            "text": "POT1",
+            "image_path": "buttons\\pot.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1140,
+            "y": 1230,
+            "size": 120,
+            "text": "POT2",
+            "image_path": "buttons\\pot.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        },
+        {
+            "x": 1590,
+            "y": 1230,
+            "size": 120,
+            "text": "POT3",
+            "image_path": "buttons\\pot.png",
+            "width_in_grids": 1,
+            "height_in_grids": 1,
+            "row_pin": null,
+            "col_pin": null
+        }
+    ]
+}
